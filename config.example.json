@@ -1,0 +1,8 @@
+{
+  "repo": "C:\\path\\to\\your-app",
+  "own": "your-name/ostinato",
+  "session": "default",
+  "space": "ostinato",
+  "flowDeck": "C:\\path\\to\\flow-deck\\plugin\\cli\\flow-deck.mjs",
+  "ignoredChecks": []
+}
