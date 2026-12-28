@@ -72,14 +72,6 @@ Windows の [herdr](https://github.com/herdrdev/herdr) と Codex で動く。依
 - 役の印と「人だけ」の見分けは環境変数なので、わざと外せば通れる
 - Codex の置き場(`CODEX_HOME`)を分けると、Windows のサンドボックスのユーザーを取り合い、管理者の許可を何度も求める。いつものものを共有する
 
-## 参考にしたもの
-
-文とコードは自分たちで書き、考え方を借りた。
-
-- [kunchenguid/no-mistakes](https://github.com/kunchenguid/no-mistakes):変わったファイルの一覧を道具が渡し、見た記録と突き合わせる
-- [garrytan/gstack](https://github.com/garrytan/gstack):直した差分だけの見直しでは見逃す、という測定
-- [RintaroYamaoka/project-bootstrap](https://github.com/RintaroYamaoka/project-bootstrap)・[claude-thinking](https://github.com/RintaroYamaoka/claude-thinking):依頼文を渡す前に疑う 5 つの観点、どこまで直すかを先に渡すこと
-
 ## ライセンス
 
 MIT
